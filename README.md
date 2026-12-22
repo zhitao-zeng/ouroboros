@@ -1,6 +1,14 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/logo-light.svg">
+  <img alt="Ouroboros Logo" src="docs/assets/logo-light.svg" width="60" height="60" align="left">
+</picture>
+
 # Ouroboros
 
 **让 AI 自己做科研、自己查漏、自己进化——在真实盲测赛场跑出可复现的硬成绩。**
+
+<br clear="left">
 
 大多数 AI Agent 要么把步骤写死成流水线，要么跑完一轮就忘。Ouroboros 只给 AI 一个断网、摸不到答案的干净沙盒，外加一位独立盲测裁判：**怎么解题让模型自己决定，跨轮怎么少走弯路、系统怎么越改越强，交给双速自进化闭环。**
 
