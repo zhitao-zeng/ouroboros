@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <defs>
+    <marker id="arrow-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <style>
+      .title { font-size: 24px; font-weight: 800; fill: #0f172a; }
+      .sub { font-size: 13px; fill: #475569; }
+      .panel-h { font-size: 13px; font-weight: 800; fill: #0f172a; }
+      .lt { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .ls { font-size: 12px; fill: #475569; }
+      .tag { font-size: 12px; font-weight: 700; fill: #ffffff; }
+      .bh { font-size: 14px; font-weight: 800; fill: #ffffff; }
+      .bt { font-size: 12px; fill: #334155; }
+      .rule-t { font-size: 12.5px; font-weight: 700; fill: #991b1b; }
+      .rule-b { font-size: 11.5px; fill: #7f1d1d; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="640" rx="16" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <text x="36" y="46" class="title">Ouroboros 四层对称架构与隔离拓扑</text>
+  <text x="36" y="70" class="sub">通用底座与业务平台严格单向解耦 · 竞赛线与交付线并列禁互导 · 离线对照考场永久物理断网</text>
+  <rect x="910" y="26" width="174" height="32" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="997" y="47" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">Isolation Topology</text>
+
+  <!-- Main Monorepo Frame -->
+  <rect x="36" y="96" width="1048" height="278" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="58" y="124" class="panel-h">实盘单仓（依赖图静态门禁：0 循环依赖 · 0 越权导入 · 0 契约错误）</text>
+
+  <!-- Layer 4 -->
+  <rect x="58" y="140" width="700" height="48" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+  <rect x="68" y="150" width="128" height="28" rx="6" fill="#d97706"/>
+  <text x="132" y="169" text-anchor="middle" class="tag">第 4 层 · 控制台</text>
+  <text x="210" y="161" class="lt">统一实时实验看板与声明式启动台</text>
+  <text x="210" y="179" class="ls">双线发车预检、Profile 编排、运行监控、主题看板与指标聚合</text>
+
+  <!-- Layer 3 -->
+  <rect x="58" y="198" width="700" height="48" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <rect x="68" y="208" width="128" height="28" rx="6" fill="#059669"/>
+  <text x="132" y="227" text-anchor="middle" class="tag">第 3 层 · 业务平台</text>
+  <text x="210" y="219" class="lt">对称双平台（竞赛评测线  ⇄  机械禁止互导  ⇄  服务交付线）</text>
+  <text x="210" y="237" class="ls">各自独立封装适配器、交付检查、技能集与组件级启动快照</text>
+
+  <!-- Layer 2 -->
+  <rect x="58" y="256" width="700" height="48" rx="10" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <rect x="68" y="266" width="128" height="28" rx="6" fill="#7c3aed"/>
+  <text x="132" y="285" text-anchor="middle" class="tag">第 2 层 · 通用角色</text>
+  <text x="210" y="277" class="lt">跨平台科研角色（严格仅向下依赖底座）</text>
+  <text x="210" y="295" class="ls">裁判员 (Evaluator) · 单题记忆 (Task Memory) · 系统进化 (System Evo) · 赛前备料 (Prep)</text>
+
+  <!-- Layer 1 -->
+  <rect x="58" y="314" width="700" height="48" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <rect x="68" y="324" width="128" height="28" rx="6" fill="#2563eb"/>
+  <text x="132" y="343" text-anchor="middle" class="tag">第 1 层 · 纯水电底座</text>
+  <text x="210" y="335" class="lt">零业务代码纯执行底座（严禁导入上层角色与平台）</text>
+  <text x="210" y="353" class="ls">隔离沙盒、三条受控 Unix 套接字、多源模型路由、受控调研桥、资产原子热交付</text>
+
+  <!-- Right Isolation Principles Box -->
+  <rect x="780" y="140" width="282" height="222" rx="12" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="800" y="166" class="rule-t">硬解耦与隔离三条铁律</text>
+  <text x="800" y="194" font-size="12" font-weight="700" fill="#991b1b">1. 四层单向禁互导</text>
+  <text x="800" y="213" class="rule-b">底座零业务依赖；竞赛线与交付线通过</text>
+  <text x="800" y="229" class="rule-b">静态依赖图检查严禁互相导入。</text>
+  <text x="800" y="256" font-size="12" font-weight="700" fill="#991b1b">2. 组件级启动快照</text>
+  <text x="800" y="275" class="rule-b">长任务仅复制本线组件到独立快照运行，</text>
+  <text x="800" y="291" class="rule-b">主线后续开发不干扰在跑实例。</text>
+  <text x="800" y="318" font-size="12" font-weight="700" fill="#991b1b">3. 凭据与真值物理隔绝</text>
+  <text x="800" y="337" class="rule-b">API 凭据仅宿主机可读，盲测真值永不</text>
+  <text x="800" y="353" class="rule-b">挂载进科研员沙盒容器。</text>
+
+  <!-- Arrows down -->
+  <line x1="205" y1="374" x2="205" y2="412" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-b)"/>
+  <rect x="116" y="381" width="178" height="22" rx="11" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="205" y="396" text-anchor="middle" font-size="11" font-weight="600" fill="#1d4ed8">快照：底座 + 竞赛平台</text>
+
+  <line x1="560" y1="374" x2="560" y2="412" stroke="#059669" stroke-width="2" marker-end="url(#arrow-g)"/>
+  <rect x="471" y="381" width="178" height="22" rx="11" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="560" y="396" text-anchor="middle" font-size="11" font-weight="600" fill="#047857">快照：底座 + 交付平台</text>
+
+  <line x1="915" y1="374" x2="915" y2="412" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow-p)"/>
+  <rect x="814" y="381" width="202" height="22" rx="11" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="915" y="396" text-anchor="middle" font-size="11" font-weight="600" fill="#6d28d9">物理断网 · 仅复用只读发行包</text>
+
+  <!-- Bottom 3 Cards -->
+  <!-- Card A -->
+  <rect x="36" y="416" width="336" height="164" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <path d="M 36 428 Q 36 416 48 416 L 360 416 Q 372 416 372 428 L 372 454 L 36 454 Z" fill="#2563eb"/>
+  <text x="54" y="440" class="bh">实盘线 A · 外部竞赛评测</text>
+  <text x="54" y="478" class="bt">• 完整闭环：底座 + 看板 + 角色 + 赛前备料</text>
+  <text x="54" y="498" class="bt">• 支持受控外联、深度调研与轮内资产热交付</text>
+  <text x="54" y="518" class="bt">• 轮内上下文重置与客观进度锚点续推</text>
+  <text x="54" y="538" class="bt">• 单账号合规提交，人工审批把关最终选版</text>
+  <text x="54" y="564" font-size="11.5" font-weight="700" fill="#1d4ed8">目标：真实外部榜单复现与稳健提分</text>
+
+  <!-- Card B -->
+  <rect x="392" y="416" width="336" height="164" rx="12" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+  <path d="M 392 428 Q 392 416 404 416 L 716 416 Q 728 416 728 428 L 728 454 L 392 454 Z" fill="#059669"/>
+  <text x="410" y="440" class="bh">实盘线 B · 容器服务交付</text>
+  <text x="410" y="478" class="bt">• 同仓复用纯底座，与竞赛线机械禁互导</text>
+  <text x="410" y="498" class="bt">• 统一服务运行入口与声明式任务包配置</text>
+  <text x="410" y="518" class="bt">• 洁净导出门禁自动拦截内部标识与调试痕迹</text>
+  <text x="410" y="538" class="bt">• 独立并发限流、评估规格与启动快照隔离</text>
+  <text x="410" y="564" font-size="11.5" font-weight="700" fill="#047857">目标：高可靠可交付容器服务与严格验收</text>
+
+  <!-- Card C -->
+  <rect x="748" y="416" width="336" height="164" rx="12" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5"/>
+  <path d="M 748 428 Q 748 416 760 416 L 1072 416 Q 1084 416 1084 428 L 1084 454 L 748 454 Z" fill="#7c3aed"/>
+  <text x="766" y="440" class="bh">独立对照仓 · 离线纯研究考场</text>
+  <text x="766" y="478" class="bt">• 永久物理断网（仅保留 lo 回环网卡）</text>
+  <text x="766" y="498" class="bt">• 零实盘知识、零外部资产、零历史轨迹挂载</text>
+  <text x="766" y="518" class="bt">• 固定预算下的成对 A/B 实验与方法验证</text>
+  <text x="766" y="538" class="bt">• 独立官方评分回放，杜绝评估口径漂移</text>
+  <text x="766" y="564" font-size="11.5" font-weight="700" fill="#6d28d9">目标：衡量未见任务上的纯净因果增益</text>
+
+  <!-- Footer -->
+  <rect x="36" y="594" width="1048" height="30" rx="8" fill="#e2e8f0"/>
+  <text x="560" y="614" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">安全底线：凭据仅宿主机受限读取 · 盲测真值与执行容器物理隔离 · 正式标尺仅支持人工签锁激活 · 离线考场与实盘零互通</text>
+</svg>
