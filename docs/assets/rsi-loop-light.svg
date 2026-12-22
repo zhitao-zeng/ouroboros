@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 288" width="1120" height="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="ar-b-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="ar-p-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="ar-m-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="288" rx="12" fill="#ffffff"/>
+
+  <!-- Header -->
+  <text x="20" y="34" font-size="16" font-weight="700" fill="#0f172a">双速自进化闭环</text>
+  <text x="150" y="34" font-size="12" fill="#64748b">清空冗长对话上下文，只继承经过独立验证的改进</text>
+  <rect x="810" y="14" width="290" height="28" rx="14" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="955" y="32" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">S(t+1) = Research(S(t), S(t), Eval)</text>
+
+  <!-- Left loop: Fast (Task Memory) -->
+  <rect x="20" y="56" width="510" height="156" rx="10" fill="#fafbfc" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="20" y="68" width="3.5" height="132" rx="1.75" fill="#1d4ed8" opacity="0.88"/>
+  <circle cx="40" cy="80" r="4" fill="#1d4ed8"/>
+  <text x="52" y="84" font-size="13" font-weight="700" fill="#0f172a">快循环 · 单题记忆</text>
+  <text x="180" y="84" font-size="11" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Task Memory</text>
+
+  <!-- 4 crisp nodes (y=106..158) -->
+  <rect x="38" y="108" width="102" height="48" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="89" y="137" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">长程探索</text>
+  <line x1="142" y1="132" x2="158" y2="132" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#ar-b-light)"/>
+
+  <rect x="162" y="108" width="102" height="48" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="213" y="137" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">盲测对账</text>
+  <line x1="266" y1="132" x2="282" y2="132" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#ar-b-light)"/>
+
+  <rect x="286" y="108" width="102" height="48" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="337" y="137" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">只读剪枝</text>
+  <line x1="390" y1="132" x2="406" y2="132" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#ar-b-light)"/>
+
+  <rect x="410" y="108" width="102" height="48" rx="7" fill="#d1fae5" stroke="#047857" stroke-width="1"/>
+  <text x="461" y="137" text-anchor="middle" font-size="12.5" font-weight="600" fill="#047857">双门禁放行</text>
+
+  <text x="38" y="190" font-size="11.5" fill="#64748b">题内自动运行 · 仅保留客观成绩与证伪死路 · 零改动系统源码</text>
+
+  <!-- Bridge arrow -->
+  <line x1="532" y1="132" x2="586" y2="132" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#ar-m-light)"/>
+  <text x="560" y="114" text-anchor="middle" font-size="10" font-weight="600" fill="#64748b">轨迹与</text>
+  <text x="560" y="126" text-anchor="middle" font-size="10" font-weight="600" fill="#64748b">终局真值</text>
+
+  <!-- Right loop: Slow (System Evo) -->
+  <rect x="590" y="56" width="510" height="156" rx="10" fill="#fafbfc" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="590" y="68" width="3.5" height="132" rx="1.75" fill="#6d28d9" opacity="0.88"/>
+  <circle cx="610" cy="80" r="4" fill="#6d28d9"/>
+  <text x="622" y="84" font-size="13" font-weight="700" fill="#0f172a">慢循环 · 系统进化</text>
+  <text x="750" y="84" font-size="11" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">System Evo</text>
+
+  <rect x="608" y="108" width="102" height="48" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="659" y="129" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">干净上下文</text>
+  <text x="659" y="145" text-anchor="middle" font-size="10.5" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">读 S(t)</text>
+  <line x1="712" y1="132" x2="728" y2="132" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#ar-p-light)"/>
+
+  <rect x="732" y="108" width="102" height="48" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="783" y="129" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">历史分叉</text>
+  <text x="783" y="145" text-anchor="middle" font-size="10.5" fill="#64748b">隔离验真</text>
+  <line x1="836" y1="132" x2="852" y2="132" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#ar-p-light)"/>
+
+  <rect x="856" y="108" width="102" height="48" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="907" y="129" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">六级账本</text>
+  <text x="907" y="145" text-anchor="middle" font-size="10.5" fill="#64748b">验证 / 证伪</text>
+  <line x1="960" y1="132" x2="976" y2="132" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#ar-p-light)"/>
+
+  <rect x="980" y="108" width="102" height="48" rx="7" fill="#ede9fe" stroke="#6d28d9" stroke-width="1"/>
+  <text x="1031" y="129" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6d28d9">人工签批</text>
+  <text x="1031" y="145" text-anchor="middle" font-size="10.5" fill="#6d28d9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">S(t+1)</text>
+
+  <text x="608" y="190" font-size="11.5" fill="#64748b">跨题复盘 · 验证与失败同记 · 永久 <tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-weight="600">auto_apply = false</tspan></text>
+
+  <!-- Bottom hairline dashed immutable boundary -->
+  <rect x="20" y="230" width="1080" height="42" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="560" y="255" text-anchor="middle" font-size="12" fill="#b91c1c"><tspan font-weight="700">不可自改红线</tspan>　·　独立裁判与盲测真值锁箱　·　预算与计费风控　·　沙盒隔离权限　·　安全门禁守卫　·　物理断网对照考场</text>
+</svg>
