@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 530" width="1120" height="530" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="530" rx="16" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <text x="36" y="44" font-size="23" font-weight="800" fill="#0f172a">Ouroboros 双速自进化闭环（RSI）</text>
+  <text x="36" y="68" font-size="13" fill="#475569">清空的是对话上下文，继承的是经过独立验证的改进 · 无需额外的元层套娃</text>
+  <rect x="760" y="24" width="324" height="34" rx="17" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="922" y="46" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">S(t+1) = Research(S(t), S(t), Eval)</text>
+
+  <!-- Left Panel: Fast Loop (Task Memory) -->
+  <rect x="36" y="96" width="496" height="330" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <path d="M 36 110 Q 36 96 50 96 L 518 96 Q 532 96 532 110 L 532 138 L 36 138 Z" fill="#2563eb"/>
+  <text x="56" y="122" font-size="14" font-weight="800" fill="#ffffff">快循环 · 单题记忆（Task Memory · 题内自动）</text>
+
+  <!-- Nodes inside Fast Loop -->
+  <rect x="64" y="164" width="194" height="68" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="161" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">1. 科研员长程探索</text>
+  <text x="161" y="211" text-anchor="middle" font-size="11.5" fill="#475569">断网沙盒 · 客观进度锚点</text>
+
+  <rect x="310" y="164" width="194" height="68" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="407" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">2. 独立三栏对账</text>
+  <text x="407" y="211" text-anchor="middle" font-size="11.5" fill="#475569">本地分 / 封箱席位 / 外部真值</text>
+
+  <rect x="310" y="276" width="194" height="68" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="407" y="303" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">3. 只读经验树重整</text>
+  <text x="407" y="323" text-anchor="middle" font-size="11.5" fill="#475569">保留证伪死路 · 剥离主观锚定</text>
+
+  <rect x="64" y="276" width="194" height="68" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="161" y="303" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">4. 双门禁放行下一轮</text>
+  <text x="161" y="323" text-anchor="middle" font-size="11.5" fill="#475569">防泄密 + 无策略指挥校验</text>
+
+  <!-- Fast loop arrows -->
+  <line x1="258" y1="198" x2="306" y2="198" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-b)"/>
+  <line x1="407" y1="232" x2="407" y2="272" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-b)"/>
+  <line x1="310" y1="310" x2="262" y2="310" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-b)"/>
+  <line x1="161" y1="276" x2="161" y2="236" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <text x="284" y="394" text-anchor="middle" font-size="12" fill="#334155" font-weight="600">作用域：仅限当前赛题 · 零改动系统源码</text>
+
+  <!-- Bridge arrow from Fast to Slow -->
+  <line x1="532" y1="256" x2="584" y2="256" stroke="#475569" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arr-s)"/>
+  <text x="558" y="242" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">轨迹与</text>
+  <text x="558" y="274" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">终局真值</text>
+
+  <!-- Right Panel: Slow Loop (System Evo) -->
+  <rect x="588" y="96" width="496" height="330" rx="14" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5"/>
+  <path d="M 588 110 Q 588 96 602 96 L 1070 96 Q 1084 96 1084 110 L 1084 138 L 588 138 Z" fill="#7c3aed"/>
+  <text x="608" y="122" font-size="14" font-weight="800" fill="#ffffff">慢循环 · 系统进化（System Evo · 人工签批）</text>
+
+  <!-- Nodes inside Slow Loop -->
+  <rect x="616" y="164" width="194" height="68" rx="10" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="713" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">1. 同源加载 S(t) 复盘</text>
+  <text x="713" y="211" text-anchor="middle" font-size="11.5" fill="#475569">干净上下文 · 按需查客观库</text>
+
+  <rect x="862" y="164" width="194" height="68" rx="10" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="959" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">2. 隔离反事实与对照</text>
+  <text x="959" y="211" text-anchor="middle" font-size="11.5" fill="#475569">历史分叉回放 · 绝不改生产</text>
+
+  <rect x="862" y="276" width="194" height="68" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="959" y="303" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">3. 六级证据状态账本</text>
+  <text x="959" y="323" text-anchor="middle" font-size="11.5" fill="#475569">验证 / 证伪全部诚实落账</text>
+
+  <rect x="616" y="276" width="194" height="68" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="713" y="303" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">4. 人工审批升级 S(t+1)</text>
+  <text x="713" y="323" text-anchor="middle" font-size="11.5" fill="#475569">新代研究者直接跑在 S(t+1)</text>
+
+  <!-- Slow loop arrows -->
+  <line x1="810" y1="198" x2="858" y2="198" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr-p)"/>
+  <line x1="959" y1="232" x2="959" y2="272" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr-p)"/>
+  <line x1="862" y1="310" x2="814" y2="310" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr-p)"/>
+  <line x1="713" y1="276" x2="713" y2="236" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr-p)"/>
+
+  <!-- 6-level ledger strip -->
+  <text x="836" y="376" text-anchor="middle" font-size="10.5" font-weight="600" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Hypothesis → Prototype → Mechanism verified → Live positive → Adopted / Rejected</text>
+  <text x="836" y="400" text-anchor="middle" font-size="12" fill="#334155" font-weight="600">作用域：通用技能 / 工具 / 记忆 / 上下文 · auto_apply = false</text>
+
+  <!-- Immutable bottom red-line bar -->
+  <rect x="36" y="446" width="1048" height="62" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="58" y="472" font-size="13" font-weight="800" fill="#991b1b">永久不可自改硬边界（System Evo 仅可观察授权结果，永久禁止修改）</text>
+  <text x="58" y="494" font-size="12" fill="#7f1d1d">① 独立裁判与盲测真值锁箱    ② 预算、配额与模型计费风控    ③ 沙盒隔离与权限边界    ④ 安全门禁守卫（guard）    ⑤ 永久物理断网的离线对照考场</text>
+</svg>
