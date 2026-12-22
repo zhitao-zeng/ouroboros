@@ -4,14 +4,15 @@
       <stop offset="0%" stop-color="#3b82f6"/>
       <stop offset="100%" stop-color="#8b5cf6"/>
     </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="336" height="132" rx="18"/>
+    </clipPath>
   </defs>
   <rect width="1280" height="640" fill="#0f172a"/>
-  <!-- Subtle ambient corner rings -->
   <circle cx="1160" cy="90" r="240" fill="#1d4ed8" opacity="0.10"/>
   <circle cx="120" cy="580" r="220" fill="#7c3aed" opacity="0.09"/>
 
-  <!-- Centered lockup -->
-  <g transform="translate(104, 154) scale(1.65)">
+  <g transform="translate(104, 152) scale(1.65)">
     <path d="M 50 14 A 36 36 0 1 1 20.5 70.5" fill="none" stroke="url(#sp-grad)" stroke-width="9" stroke-linecap="round"/>
     <polygon points="15,61 31,68 18,79" fill="#8b5cf6"/>
     <path d="M 50 72 A 22 22 0 1 1 68.5 38" fill="none" stroke="#60a5fa" stroke-width="6.5" stroke-linecap="round"/>
@@ -19,27 +20,32 @@
     <circle cx="50" cy="50" r="5" fill="#10b981"/>
   </g>
 
-  <text x="312" y="232" font-size="88" font-weight="800" fill="#f8fafc" letter-spacing="-2">Ouroboros</text>
-  <text x="316" y="290" font-size="30" font-weight="500" fill="#94a3b8">Single-agent long-horizon autonomous research &amp; dual-speed RSI</text>
+  <text x="312" y="230" font-size="88" font-weight="800" fill="#f8fafc" letter-spacing="-2">Ouroboros</text>
+  <text x="316" y="288" font-size="30" font-weight="500" fill="#94a3b8">Single-agent long-horizon autonomous research &amp; dual-speed RSI</text>
 
-  <!-- 3 Clean Result Pills -->
-  <g transform="translate(104, 410)">
-    <rect x="0" y="0" width="336" height="122" rx="18" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
-    <rect x="0" y="0" width="336" height="6" rx="3" fill="#3b82f6"/>
-    <text x="28" y="42" font-size="18" font-weight="700" fill="#cbd5e1">ROGII 2 · 已结赛私榜</text>
-    <text x="28" y="88" font-size="34" font-weight="800" fill="#ffffff">#24 / 725 · 银牌</text>
-    <text x="28" y="109" font-size="15" font-weight="600" fill="#60a5fa">前 3.31% · 0.8905 → 0.9125</text>
+  <g transform="translate(104, 404)">
+    <g>
+      <rect x="0" y="0" width="336" height="132" rx="18" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+      <rect x="0" y="0" width="336" height="6" fill="#3b82f6" clip-path="url(#card-clip)"/>
+      <text x="26" y="42" font-size="17.5" font-weight="700" fill="#cbd5e1">ROGII 2 · 已结赛私榜</text>
+      <text x="26" y="84" font-size="30" font-weight="800" fill="#ffffff">#24 / 725 · 银牌</text>
+      <text x="26" y="112" font-size="15" font-weight="600" fill="#60a5fa">前 3.31% · 0.8905 → 0.9125</text>
+    </g>
 
-    <rect x="368" y="0" width="336" height="122" rx="18" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
-    <rect x="368" y="0" width="336" height="6" rx="3" fill="#8b5cf6"/>
-    <text x="396" y="42" font-size="18" font-weight="700" fill="#cbd5e1">Enveda 2026 · 已结赛私榜</text>
-    <text x="396" y="88" font-size="34" font-weight="800" fill="#ffffff">#65 / 7,425 · 银牌</text>
-    <text x="396" y="109" font-size="15" font-weight="600" fill="#c4b5fd">前 0.88% · 盲测稳住大洗牌</text>
+    <g transform="translate(368, 0)">
+      <rect x="0" y="0" width="336" height="132" rx="18" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+      <rect x="0" y="0" width="336" height="6" fill="#8b5cf6" clip-path="url(#card-clip)"/>
+      <text x="26" y="42" font-size="17.5" font-weight="700" fill="#cbd5e1">Enveda 2026 · 已结赛私榜</text>
+      <text x="26" y="84" font-size="30" font-weight="800" fill="#ffffff">#65 / 7,425 · 银牌</text>
+      <text x="26" y="112" font-size="15" font-weight="600" fill="#c4b5fd">前 0.88% · 盲测稳住大洗牌</text>
+    </g>
 
-    <rect x="736" y="0" width="336" height="122" rx="18" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
-    <rect x="736" y="0" width="336" height="6" rx="3" fill="#10b981"/>
-    <text x="764" y="42" font-size="18" font-weight="700" fill="#cbd5e1">Quantum AI · 公榜快照</text>
-    <text x="764" y="88" font-size="34" font-weight="800" fill="#ffffff">#111 / 5,366</text>
-    <text x="764" y="109" font-size="15" font-weight="600" fill="#6ee7b7">前 2.07% · ↑595 位 (+0.717)</text>
+    <g transform="translate(736, 0)">
+      <rect x="0" y="0" width="336" height="132" rx="18" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+      <rect x="0" y="0" width="336" height="6" fill="#10b981" clip-path="url(#card-clip)"/>
+      <text x="26" y="42" font-size="17.5" font-weight="700" fill="#cbd5e1">Quantum AI · 公榜快照</text>
+      <text x="26" y="84" font-size="30" font-weight="800" fill="#ffffff">#111 / 5,366</text>
+      <text x="26" y="112" font-size="15" font-weight="600" fill="#6ee7b7">前 2.07% · ↑595 位 (+0.717)</text>
+    </g>
   </g>
 </svg>
